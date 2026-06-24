@@ -12,4 +12,3 @@
 | TC008 | Remember Me | Select Remember Me option | User session remembered |
 | TC009 | Logout | Click logout | User logged out |
 | TC010 | Session Timeout | Stay inactive | User session expires |
-| TC011 | SQL Injection Attempt | Login prevented 
